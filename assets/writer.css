@@ -1,0 +1,7 @@
+#ahoura-writing-panel {padding:16px; max-width:100%;}
+#ahoura-writing-panel label {display:block;font-weight:600;margin:14px 0 6px;}
+#ahoura-writing-panel textarea,#ahoura-writing-panel select {width:100%;max-width:100%;}
+#ahoura-writing-panel textarea {line-height:1.9;}
+#ahoura-writing-panel #ahoura-generate {margin-top:12px;}
+#ahoura-writing-panel .ahoura-actions {display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+#ahoura-status {min-height:24px;}

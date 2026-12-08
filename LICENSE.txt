@@ -1,0 +1,4 @@
+AHOURA CONNECTOR — PROPRIETARY LICENSE
+Copyright (c) 2026 Majid Ahmadi. All rights reserved.
+Permission is granted to install and run unmodified copies for personal or internal business use, subject to applicable law. Redistribution, republication, sale, modification, rebranding, renaming or removal of attribution requires prior written permission from the copyright holder. Approved redistribution must retain the author, copyright and license notices. Contact: https://ahoura-group.ir/.
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY, TO THE EXTENT PERMITTED BY LAW. This notice does not override third-party license obligations, statutory rights or permissions granted by GitHub's applicable terms. This is not an open-source license. GPL compatibility requires independent legal review before distribution.
